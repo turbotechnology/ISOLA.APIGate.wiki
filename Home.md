@@ -1,4 +1,4 @@
-* [OLE Automation Interaface](https://github.com/turbotechnology/ISOLA.APIGate/wiki/OLE-Automation-Interaface)
+* [OLE Automation Interaface TX/T9](https://github.com/turbotechnology/ISOLA.APIGate/wiki/OLE-Automation-Interaface)
 * Настройка http-сервера TX (старый стиль)
 * Настройка http-сервера TX (новый стиль)
 * [Настройка https на TX](https://github.com/turbotechnology/ISOLA.APIGate/wiki/Настройка-https)
