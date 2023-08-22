@@ -6,6 +6,6 @@
     start-ssh-agent
 * Добавьте закрытый ключ SSH в ssh-agent  
     ssh-add %userprofile%\.ssh\id_rsa
-* Добавьте открытый ключ SSH в учетную запись на [github](https://github.com/settings/ssh/new)/[gitlab](https://gitlab.com/-/profile/keys)
-    чтобы взять его в буфер обмена  
+* Добавьте открытый ключ SSH в учетную запись на [github](https://github.com/settings/ssh/new)/[gitlab](https://gitlab.com/-/profile/keys)  
+    чтобы из командной строки взять его в буфер обмена  
     cat %userprofile%\.ssh\id_rsa.pub | clip
