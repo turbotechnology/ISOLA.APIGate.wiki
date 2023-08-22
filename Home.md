@@ -3,3 +3,4 @@
 * Настройка http-сервера TX (новый стиль)
 * [Настройка https на TX](https://github.com/turbotechnology/ISOLA.APIGate/wiki/Настройка-https)
 * [Настройка VPN AnyConnect/OpenConnect](https://github.com/turbotechnology/ISOLA.APIGate/wiki/AnyConnect-OpenConnect)
+* [Подключение к git по ssh (генерация ключа)](https://github.com/turbotechnology/ISOLA.APIGate/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA-git-%D0%BF%D0%BE-ssh-(%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0))
