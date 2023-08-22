@@ -4,8 +4,8 @@
     запросит имя файла с ключа и пароль, можно нажать 3 раза Enter, будет имя ключа по умолчанию id_rsa и без пароля
 * Запустите ssh-agent
     ssh-agent
-* Добавьте закрытый ключ SSH в ssh-agent
+* Добавьте закрытый ключ SSH в ssh-agent  
     ssh-add %userprofile%\.ssh\id_rsa
-* Добавьте открытый ключ SSH в учетную запись на github/gitlab  
-    чтобы взять его в буфер обмена
+* Добавьте открытый ключ SSH в учетную запись на github/gitlab   
+    чтобы взять его в буфер обмена  
     cat %userprofile%\.ssh\id_rsa.pub | clip
