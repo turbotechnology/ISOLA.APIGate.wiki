@@ -1,9 +1,9 @@
 * cd C:\Program Files\Git\usr\bin
-* сформировать ключ  
+* Сформируйте ключ  
     ssh-keygen -t rsa -b 4096 -C "your email"  
     запросит имя файла с ключа и пароль, можно нажать 3 раза Enter, будет имя ключа по умолчанию id_rsa и без пароля
-* Запустите ssh-agent
-    ssh-agent
+* Запустите ssh-agent  
+    start-ssh-agent
 * Добавьте закрытый ключ SSH в ssh-agent  
     ssh-add %userprofile%\.ssh\id_rsa
 * Добавьте открытый ключ SSH в учетную запись на github/gitlab   
